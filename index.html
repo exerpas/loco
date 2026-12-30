@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Loco Rails and Tails site</title>
+<meta name="claude:search" content="Interactive landing page prototype for the co-op train video game Loco: Rails &amp; Tails. Scrolling drives a detailed cartoon 3D steam train with an animal crew through desert, swamp, ice and mine stations, each one a section: about, game modes, gallery, updates, tips, community and FAQ, plus an outdoor cinema with the game trailer. Colourful Wild West look, unofficial design concept, indie game website mockup." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#1487cc" />
+
+<!-- =====================  DOWNLOAD BUTTONS  =====================
+     Put your file in the "download" folder and call it LocoRailsAndTails
+     (LocoRailsAndTails.zip, .exe, .msi, .rar, .7z, .dmg or .apk). Nothing else to do:
+     every Download button finds it. For another name or a full https:// address,
+     write it here, for example "download/MyGame.zip". -->
+<script>
+  window.LOCO_DOWNLOAD = "download/LocoRailsAndTails"
+</script>
+<style>
+  .splash { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; background: radial-gradient(ellipse at 50% 42%, #ffd894 0, #f0a45c 38%, #b04a34 78%, #6b2438); }
+  .splash img { width: min(640px, 80vw, 90vh); height: auto; animation: signboard 3.4s ease-in-out infinite; transform-origin: 40% 0; }
+  .splash p { position: relative; overflow: hidden; margin: 0; box-sizing: border-box; width: min(340px, 78vw); border: 4px solid #2d1033; border-radius: 14px; padding: 9px 16px 10px; background: #fff3da; color: #2d1033; font: 700 17px/1.45 "Zilla Slab", Georgia, serif; text-align: center; }
+  .splash i { position: absolute; inset: 0; background: #ffc129; transform: scaleX(0); transform-origin: 0 50%; transition: transform .35s; } .splash span { position: relative; }
+  @keyframes signboard { 0%, 100% { transform: rotate(-.9deg); } 50% { transform: rotate(1.1deg) translateY(4px); } }
+</style>
+  <script>if (location.protocol === 'file:') document.write('<script src="./app/pack.js" defer><\/script>')</script>
+  <script defer src="./app/site.js"></script>
+</head>
+<body>
+<div id="root"><!-- Loading board: painted by the browser at once, before any script has arrived -->
+<div class="splash"><img  src="./visual/logo/logo.webp" alt="Loco: Rails &amp; Tails" width="1040" height="659" fetchpriority="high"><p><i></i><span>Stoking the boiler…</span></p></div></div>
+<noscript>This page needs JavaScript. The game is at store.steampowered.com/app/3576920.</noscript>
+</body>
+</html>

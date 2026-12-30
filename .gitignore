@@ -1,0 +1,6 @@
+node_modules/
+source/tools/blender/out/
+source/models/
+__pycache__/
+.DS_Store
+Thumbs.db
